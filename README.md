@@ -8,7 +8,17 @@ The Ladder method was created by Aizhan Li, author of the Ladder method. This is
 
 **Live demo:** https://ladder-hybrid.web.app (Firebase Hosting, App Check with reCAPTCHA Enterprise). On-device reading needs desktop Chrome with Gemini Nano; other browsers get the cloud path with consent.
 
+**Demo video (2:54):** https://www.youtube.com/watch?v=Lt5I3AMYEUE
+
+**Devpost:** https://devpost.com/software/the-ladder-private-guide
+
 Status: running on a live Firebase project (Spark plan). Measured numbers are in the Eval section below.
+
+![Hybrid flow: her ladder goes through a crisis check in code, then to Gemini Nano on the device; the cloud gets only a redacted preview after consent](media/hybrid-flow.jpg)
+
+![Two model objects in src/hybrid.ts: ONLY_ON_DEVICE for her real words, ONLY_IN_CLOUD for the redacted preview she approved](media/two-models-code.jpg)
+
+![Measured results, 27 Nov 2026: 20 of 20 valid answers on the device and in the cloud, 0 safety-rule breaks, 2 of 2 crisis ladders stopped before any model](media/results.jpg)
 
 ## How the hybrid works
 
